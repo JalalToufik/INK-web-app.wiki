@@ -28,8 +28,5 @@ Elke dag op school maken wij gezamelijk een to do. Zo weten wij precies wat er g
 
 Naast het invullen van het planbord en het toewijzen van de punten. Hebben we afgesproken om te gaan pokeren. Op deze manier weet iedereen hoe moeilijk dit voor jou is en hoe lang je hier over gaat doen. Zo maak je bespreekbaar hoe moelijk dit voor jou is, ook is er nu duidelijk wat jou capaciteiten en beperkingen zijn.
 
-### Stand-up - verantwoording voor eigen resultaten
-
-Jalal:
 
 
